@@ -61,6 +61,12 @@
             "changeable": 0,
             "ext": "http://wyys.qcy168.top/json/优酷.js"
         },
+		{
+            "name": "智能加载",
+            "key": "智能加载",
+            "type": 3,
+            "api": "https://ghfast.top/https://raw.githubusercontent.com/FGBLH/EHR663/refs/heads/main/py/智能加载v5.1.py"
+        },
         {
             "key": "csp_appys_影盒",
             "name": "👑探探4K",
