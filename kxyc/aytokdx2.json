@@ -30,6 +30,259 @@
       "api": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
       "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/百忙无果.js"
     },
+	      {
+      "key": "腾讯视频",
+      "name": "📺️企鹅 | 官方",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E8%85%BE%E8%AE%AF.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "爱奇艺视频",
+      "name": "🥝猕猴桃 | 官方",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E7%88%B1%E5%A5%87%E8%89%BA.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "优酷视频",
+      "name": "📺️优裤 | 官方",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E4%BC%98%E9%85%B7.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "芒果视频",
+      "name": "🥭芒果 | 官方",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/%E8%8A%92%E6%9E%9C.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "哔哩哔哩",
+      "name": "📺️B站 | 官方",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/js/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/lib/B%E7%AB%99.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "八戒影视",
+      "name": "天蓬 | 影视",
+      "type": 3,
+      "api": "csp_AppBJ",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "新影视",
+      "name": "新映 | 影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E6%96%B0%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "VIP兔",
+      "name": "贵宾兔 | 影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/VIP%E5%85%94.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "可可影视",
+      "name": "可可豆 | 影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/%E5%8F%AF%E5%8F%AF%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "FreeOK",
+      "name": "自由通 | 影视",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/EasyXC/EasyTVbox/main/py/FreeOK.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "ACFun",
+      "name": "AC饭 | 合集",
+      "type": 3,
+      "api": "csp_ACFun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "style": {
+        "type": "rect",
+        "ratio": 1.433
+      }
+    },
+    {
+      "key": "三六零",
+      "name": "圆周 | 视频",
+      "type": 3,
+      "api": "csp_SP360",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "七猫短剧",
+      "name": "七尾猫 | 短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "genre": "shortdrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "河马短剧",
+      "name": "水马 | 短剧",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "genre": "shortdrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "围观短剧",
+      "name": "众览 | 短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "genre": "shortdrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "好看短剧",
+      "name": "悦目 | 短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "genre": "shortdrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "星芽短剧",
+      "name": "星苗 | 短剧",
+      "type": 3,
+      "api": "csp_ShortXingya",
+      "genre": "shortdrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "果果短剧",
+      "name": "果实 | 短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "请求头": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/User-Agent$MOBILE_UA",
+        "编码": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/UTF-8",
+        "分类": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+        "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
+      },
+      "genre": "shortdrama",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "看剧",
+      "name": "观剧 | 影视",
+      "type": 3,
+      "api": "csp_KanJuAI",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "懂片",
+      "name": "识片 | 影视",
+      "type": 3,
+      "api": "csp_DongPian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "星辰影视",
+      "name": "星汉 | 影视",
+      "type": 3,
+      "api": "csp_XingChen",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "独播影视",
+      "name": "独映 | 影视",
+      "type": 3,
+      "api": "csp_Duboku",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "金牌影视",
+      "name": "金奖 | 影视",
+      "type": 3,
+      "api": "csp_Jpys",
+      "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "爱看机器人",
+      "name": "喜观 | 影视",
+      "type": 3,
+      "api": "csp_Ikanbot",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "1905",
+      "name": "一九零五 | 影视",
+      "type": 3,
+      "api": "csp_Web1905",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
+    },
 	    {
       "key": "bfzy_暴风",
       "name": "🌪️┃暴风┃采集",
