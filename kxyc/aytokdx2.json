@@ -208,9 +208,9 @@
       "type": 3,
       "api": "csp_XBPQ",
       "ext": {
-        "请求头": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/User-Agent$MOBILE_UA",
-        "编码": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/UTF-8",
-        "分类": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+        "请求头": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/User-Agent$MOBILE_UA",
+        "编码": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/UTF-8",
+        "分类": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
         "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
       },
       "genre": "shortdrama",
@@ -686,7 +686,7 @@
         "ratio": 1.433
       },
       "ext": {
-        "n": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩合集",
+        "n": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩合集",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       }
     },
@@ -883,7 +883,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "n": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩音乐",
+        "n": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩音乐",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -900,7 +900,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "n": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩听书",
+        "n": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩听书",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -917,7 +917,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "n": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩相声",
+        "n": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩相声",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -934,7 +934,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "n": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩小品",
+        "n": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩小品",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -951,7 +951,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": {
-        "n": "https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩戏曲",
+        "n": "https://ghfast.top/https://raw.githubusercontent.com/niubihu1/tvbox-/main/哔哩戏曲",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -995,7 +995,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/哔嘀影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/哔嘀影视.json"
     },
     {
       "key": "csp_Ddys",
@@ -1034,7 +1034,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧屋.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧屋.json"
     },
     {
       "key": "csp_XYQHiker_风车动漫",
@@ -1044,7 +1044,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风车动漫.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风车动漫.json"
     },
     {
       "key": "csp_XYQHiker_樱花动漫",
@@ -1054,7 +1054,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json"
     },
     {
       "key": "csp_XYQHiker_去看吧动漫",
@@ -1064,7 +1064,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json"
     },
     {
       "key": "csp_XYQHiker_嗷呜动漫",
@@ -1074,7 +1074,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json"
     },
     {
       "key": "csp_XYQHiker_动漫巴士",
@@ -1084,7 +1084,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json"
     },
     {
       "key": "csp_XYQHiker_农民影视",
@@ -1094,7 +1094,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/农民影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/农民影视.json"
     },
     {
       "key": "csp_XYQHiker_剧圈圈",
@@ -1104,7 +1104,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/剧圈圈.json",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/剧圈圈.json",
       "click": "document.getElementById('playleft').children[0].contentWindow.document.getElementById('start').click()"
     },
     {
@@ -1115,7 +1115,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json"
     },
     {
       "key": "csp_XYQHiker_电影盒子",
@@ -1125,7 +1125,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/电影盒子.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/电影盒子.json"
     },
     {
       "key": "csp_XYQHiker_可可影视",
@@ -1135,7 +1135,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/可可影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/可可影视.json"
     },
     {
       "key": "csp_XYQHiker_爱看影视",
@@ -1145,7 +1145,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看影视.json"
     },
     {
       "key": "csp_XYQHiker_看影网",
@@ -1155,7 +1155,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json"
     },
     {
       "key": "csp_XYQHiker_瓜子影院",
@@ -1165,7 +1165,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/瓜子影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/瓜子影视.json"
     },
     {
       "key": "csp_XYQHiker_八号影视",
@@ -1175,7 +1175,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/八号影视.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/八号影视.json"
     },
     {
       "key": "csp_XYQHiker_来看点播",
@@ -1185,14 +1185,14 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/来看点播.json"
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/来看点播.json"
     },
     {
       "key": "drpy_js_金牌",
       "name": "金牌影视(js)",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/金牌影视.js"
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/金牌影视.js"
     },
     {
       "key": "柚子资源",
@@ -1283,8 +1283,8 @@
       "key": "drpy_js_豆瓣",
       "name": "豆瓣(js)",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/drpy.js"
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+      "ext": "https://ghfast.top/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/drpy.js"
     }
   ],
   "parses": [
